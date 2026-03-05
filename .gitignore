@@ -18,6 +18,7 @@ toupdate.txt
 *.prism
 *.rnk
 *.soft.gz
+*.~*
 
 plastic/write/*
 plastic/data/*
