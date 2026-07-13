@@ -19,8 +19,16 @@ toupdate.txt
 *.rnk
 *.soft.gz
 *.~*
+*.loom
+*.feather
+*.tbl
+*.txt
+*.tsv
 
+SCENIC/*.csv
 plastic/write/*
 plastic/data/*
 plastic/figures/*
 Marjanovic_et_al_2020/data/*
+Marjanovic_et_al_2020/SCENIC/*.csv
+control/SCENIC/*.csv
