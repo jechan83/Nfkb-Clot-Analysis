@@ -25,6 +25,7 @@ toupdate.txt
 *.txt
 *.tsv
 
+Human_SCENIC/GSE131907
 SCENIC/*.csv
 plastic/write/*
 plastic/data/*
@@ -32,3 +33,4 @@ plastic/figures/*
 Marjanovic_et_al_2020/data/*
 Marjanovic_et_al_2020/SCENIC/*.csv
 control/SCENIC/*.csv
+PDX_SCENIC/regulons.csv
