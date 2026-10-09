@@ -24,6 +24,10 @@ toupdate.txt
 *.tbl
 *.txt
 *.tsv
+*.gz
+*.bam
+*.bai
+*.html
 
 Human_SCENIC/GSE131907
 SCENIC/*.csv
@@ -34,3 +38,4 @@ Marjanovic_et_al_2020/data/*
 Marjanovic_et_al_2020/SCENIC/*.csv
 control/SCENIC/*.csv
 PDX_SCENIC/regulons.csv
+control/gsea_hpcs_vs_other/results
