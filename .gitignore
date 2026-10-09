@@ -39,3 +39,6 @@ Marjanovic_et_al_2020/SCENIC/*.csv
 control/SCENIC/*.csv
 PDX_SCENIC/regulons.csv
 control/gsea_hpcs_vs_other/results
+drug_treatments/IGO18744*
+NFkB_GEMM/JC2499
+NFkB_GEMM/IGO15570_JC2434_JC2438_JC2499
