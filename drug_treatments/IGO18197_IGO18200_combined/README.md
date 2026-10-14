@@ -1,6 +1,12 @@
-# HPCS_LUAD
-Part of the code base for analysis of the high-plasticity cell state in lung adenocarcinoma study by Chan*, Pan* et. al. 
+# Nfkb-Clot-Analysis
+Code base for high-plasticity cell state in lung adenocarcinoma study by Krause*, Chan* et. al. 
 
-## Processing of 10x single cell mRNA sequencing data generated from tumors below.  Cells were hashed using mouse TotalSeq B hashes as per Stoeckius et al., Genome Biology, 2018.
+_Requirements_: SCANPY, AnnData, Scipy
 
-_IGO16235\_IGO16562\_combined_ - Contains the Jupyter notebook to concatenate IGO16235 and IGO16562. Run after processing the code in IGO16235 and IGO16562.  
+## Part 1 - Processing of 10x Single Cell Mouse Sequencing Data (recommended to run these in the order shown).
+
+All generated sequencing data and count matrices are available at the NCBI Gene-Expression Omnibus under accession record GSExxxxxx. 
+
+The code in these subdirectories are meant to preprocess the scRNA-seq sequencing data from depletion experiments which used diphtheria toxin.
+
+**_IGO18197\_IGO18200\.ipynb_** - Contains the Jupyter notebook to concatenate IGO18197 and IGO18200. Run after processing the code in IGO18197 and IGO18200.  
