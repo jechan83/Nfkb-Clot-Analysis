@@ -26,8 +26,15 @@ _samtools.conda.yml_ - Conda package list used to analyze the degenerate barcode
    1. **_JC2434_** - Contains the Jupyter notebook to process FACS sorted LUAD tumors 18 weeks post tumor induction derived from _KP Rosa26<sup>RIK/+</sup>_ mice. Tumors were initiated with lentivirus containing either shRenilla or shNfkb1 hairpins. Mice were treated with Doxycycline for 1 week prior to harvest to induce hairpin expression.
    2. **_JC2438_** - Contains the Jupyter notebook to process FACS sorted LUAD tumors 18 weeks post tumor induction derived from _KP Rosa26<sup>RIK/+</sup>_ mice. Tumors were initiated with lentivirus containing either shRenilla or shNfkb1 hairpins. Mice were treated with Doxycycline for 1 week prior to harvest to induce hairpin expression.
    3. **_IGO15570_** - Contains the Jupyter notebook to process FACS sorted LUAD tumors 17 weeks post tumor induction derived from _KP Rosa26<sup>RIK/+</sup>_ mice. Tumors were initiated with lentivirus containing either shRenilla, shNfkb1,  shRela, or shRel hairpins. Mice were treated with Doxycycline for 1 week prior to harvest to induce hairpin expression.
-   4. **_JC2499_** -  Contains the Jupyter notebook to process FACS sorted LUAD tumors 17 weeks post tumor induction derived from _KP Rosa26<sup>RIK/+</sup>_ mice. Tumors were initiated with lentivirus containing either Cre or IkbSR-Cre construct. Mice were treated with Doxycycline for 1 week prior to harvest to induce hairpin expression.
-   5. **IGO15570\_JC2434\_JC2438\_\_JC2499_** - Contains the Jupyter notebook to concatenate and process IGO15770/JC2434/JC2438/JC2499. Run after processing the code in the individual folders above.
+   4. **_IGO18134_** -  Contains the Jupyter notebook to process FACS sorted LUAD tumors 17 weeks post tumor induction derived from _KP Rosa26<sup>RIK/+</sup>_ mice. Tumors were initiated with lentivirus containing either Cre or IkbSR-Cre construct. Mice were treated with Doxycycline for 1 week prior to harvest to induce hairpin expression.
+   5. **IGO15570\_JC2434\_JC2438\_IGO18134_** - Contains the Jupyter notebook to concatenate and process IGO15770/JC2434/JC2438/JC2499. Run after processing the code in the individual folders above.
+
+**_drug_treatments_** - Contains the Jupyter notebooks to process _KPfrt Slc4a11<sup>MCD/+</sup> Rosa26<sup>mTmG/+</sup>_ tumors treated with vehicle, Vorapaxar, or anti-IL1R1 antibody.
+   1. **_IGO18197_** - Jupyter notebook to process _KPfrt Slc4a11<sup>MCD/+</sup> Rosa26<sup>mTmG/+</sup>_ tumors harvested 17 weeks post tumor induction after ~2 weeks of lineage tracing post Tamoxifen under therapeutic pressure with either vehicle, Vorapaxar, or anti-IL1R1 antibody.
+   2. **_IGO18200_** - Jupyter notebook to process _KPfrt Slc4a11<sup>MCD/+</sup> Rosa26<sup>mTmG/+</sup>_ tumors harvested 17 weeks post tumor induction after ~2 weeks of lineage tracing post Tamoxifen under therapeutic pressure with either vehicle, Vorapaxar, or anti-IL1R1 antibody.
+   3. **_IGO18197\_IGO18200\_combined_** - Contains the Jupyter notebook to concatenate IGO18197 and IGO18200. Run after processing the code in IGO18197 and IGO18200.  
+
+**_GTEX_** - Contains the Jupyter notebook to download and export GTEX data for PLG
 
 ## Part 2 - Processing of previously published scRNA-seq data
 
