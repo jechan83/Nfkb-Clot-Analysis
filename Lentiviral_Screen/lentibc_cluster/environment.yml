@@ -1,0 +1,13 @@
+name: lentibc
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - samtools>=1.10
+  - anndata   # lentibc.obs.add_to_adata and the unit tests
