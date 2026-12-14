@@ -1,10 +1,10 @@
 # Nfkb-Clot-Analysis
+Code base for "Plasminogen activation drives plasticity in lung cancer" by Krause*, Chan* et. al. 
 
-Code base for high-plasticity cell state in lung adenocarcinoma study by Krause*, Chan* et. al. 
-
-_Requirements_: SCANPY, AnnData, Scipy
+_Requirements_: SCANPY, AnnData, Scipy, pySCENIC
 
 ## Part 1 - Processing of 10x Single Cell Mouse Sequencing Data (recommended to run these in the order shown).
+
 ## Human_SCENIC analysis
 
 **_01\_Human\_SCENIC.ipynb_** - Contains the Jupyter notebook to process downloaded data from Kim et al., Nat Comm 2020 (GSE131907); output for SCENIC
