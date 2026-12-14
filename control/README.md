@@ -1,5 +1,5 @@
 # Nfkb-Clot-Analysis
-Code base for high-plasticity cell state in lung adenocarcinoma study by Krause*, Chan* et. al. 
+Code base for "Plasminogen activation drives plasticity in lung cancer" by Krause*, Chan* et. al. 
 
 _Requirements_: SCANPY, AnnData, Scipy
 
@@ -11,4 +11,4 @@ The code in these subdirectories are meant to preprocess the scRNA-seq sequencin
 
 **_01_getData.ipynb_** - Contains the Jupyter notebook to download data from GSE277777.
 
-**_02_processData.ipynb_** - Contains the Jupyter notebook to concatenate tumor data downloaded from GSE277777, generates data for Fig 2c, Ext. Data Fig 4e-h, Ext. Data Fig 5d.
+**_02_processData.ipynb_** - Contains the Jupyter notebook to concatenate tumor data downloaded from GSE277777.
