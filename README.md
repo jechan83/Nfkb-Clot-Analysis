@@ -1,5 +1,5 @@
 # Nfkb-Clot-Analysis
-Code base for analysis of NF-kB and receptor pathways the LUAD study by Krause*, Chan* et. al. 
+Code base for "Plasminogen activation drives plasticity in lung cancer" by Krause*, Chan* et. al. 
 
 _Requirements_: SCANPY, AnnData, Scipy
 
