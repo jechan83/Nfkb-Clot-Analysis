@@ -1,13 +1,11 @@
 # Nfkb-Clot-Analysis
-Code base for analysis of NF-kB and receptor pathways LUAD study by Krause*, Chan* et. al. 
+Code base for "Plasminogen activation drives plasticity in lung cancer" by Krause*, Chan* et. al. 
 
 _Requirements_: SCANPY, AnnData, Scipy
 
-_Note_: This specific analysis was run on an Intel MacPro 64-bit machine.
-
 ## Part 1 - Processing of 10x Single Cell Mouse Sequencing Data (recommended to run these in the order shown).
 
-All generated sequencing data and count matrices are available at the NCBI Gene-Expression Omnibus under accession record GSExxxxxx. Run in the order shown.
+All generated sequencing data and count matrices are available at the NCBI Gene-Expression Omnibus under accession record GSE318469. Run in the order shown.
 
 **_preprocess_** - Contains the scripts to run Picard on the possorted_genome_bam.bam file from CellRanger outputs (these must be regenerated individually from source files per GEO policy). Run on each lane individually.
 
