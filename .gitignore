@@ -28,6 +28,8 @@ toupdate.txt
 *.bam
 *.bai
 *.html
+*__pycache__
+*._*
 
 Human_SCENIC/GSE131907
 SCENIC/*.csv

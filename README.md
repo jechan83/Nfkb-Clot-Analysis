@@ -36,6 +36,12 @@ _samtools.conda.yml_ - Conda package list used to analyze the degenerate barcode
 
 **_GTEX_** - Contains the Jupyter notebook to download and export GTEX data for PLG
 
+**_TCGA_** - Contains the Jupyter notebook to export Ext Data Fig 8f
+
+**_PDX_SCENIC_** - Contains the skeleton code and SLURM submission file to run pySCENIC on PDX data
+
+**_SCENIC_** - Contains the code to run pySCNIEC on autochthonous GEMM data
+
 ## Part 2 - Processing of previously published scRNA-seq data
 
 We downloaded publicly available scRNA-seq data from mouse and human studies across different tissues including colon, skin, prostate, pancreas, and breast. Below is the breakdown of which files were used to analyze the data and the corresponding figures in the publication.
@@ -60,11 +66,10 @@ This Directory generates data for:
 | Prostate      | mouseProstate             | Plasticity    | 5                        | 35981096 |
 | Pancreas_T    | mousePancreas             | Basal         | 5                        | 35952360 |
 | Pancreas_B    | mousePancreasB            |               | 5                        | 33536616 | 
-| Breast        | mouseBreast               |               | 5                        | 32840210 |
-| Lung          | makeLuadAdata             | HPCS          | 5; ED11                  | 32707077 |
-| Lung          | mouseLung                 | DATP          | 5; ED11                  | 32750316 |
-| Lung          | mouseLung                 | ADI           | 5; ED11                  | 32678092 |
-| Lung          | mouseLung                 | PATS          | 5; ED11                  | 32661339 |
+| Lung          | makeLuadAdata             | HPCS          | ED19                     | 32707077 |
+| Lung          | mouseLung                 | DATP          | ED19                     | 32750316 |
+| Lung          | mouseLung                 | ADI           | ED19                     | 32678092 |
+| Lung          | mouseLung                 | PATS          | ED19                     | 32661339 |
 | Skin Injury   | regen_mouseSkin           | wound         | 5                        | 32187560 | 
 |               |                           |               |                          |          |
 | **Human**     |                           |               |                          |          |
@@ -72,11 +77,11 @@ This Directory generates data for:
 | Skin          | humanSkinJi2020           |               | 5                        | 32579974 |
 | Prostate      | humanProstateDong2020     |               | 5                        | 33328604 |
 | Pancreas      | humanPancreasSteele2020   |               | 5                        | 34296197 |
-| Lung          | humanLungMDA              | KAC           | 5; ED11                  | 38418883 |
-| Lung          | humanLungKim              |               | 5; ED11                  | 32385277 |
-| Lung          | humanLungBischoff         |               | 5; ED11                  | 34663877 |
-| Lung          | humanLungDost             |               | 5; ED11                  | 32891189 |
-| Lung          | pdxLung                   |               | 5; ED11                  | This Study |
+| Lung          | humanLungMDA              | KAC           | 5; ED19                  | 38418883 |
+| Lung          | humanLungKim              |               | 5; ED19                  | 32385277 |
+| Lung          | humanLungBischoff         |               | 5; ED19                  | 34663877 |
+| Lung          | humanLungDost             |               | 5; ED19                  | 32891189 |
+| Lung          | pdxLung                   |               | 5; ED19                  | This Study |
 | Ovarian       | humanOvarianQ             |               | 5                       | 35196078 |
 | **Pan Cancer** |                          |               |                          |          |
 | Yanai         |                           | Stress        | 5                        | 35931863 |
