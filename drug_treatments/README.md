@@ -7,8 +7,6 @@ _Requirements_: SCANPY, AnnData, Scipy
 
 All generated sequencing data and count matrices are available at the NCBI Gene-Expression Omnibus under accession record GSE318469.
 
-The code in these subdirectories are meant to preprocess the scRNA-seq sequencing data from depletion experiments which used diphtheria toxin.
-
 **_IGO18197_** - Jupyter notebook to process _KPfrt Slc4a11<sup>MCD/+</sup> Rosa26<sup>mTmG/+</sup>_ tumors harvested 17 weeks post tumor induction after ~2 weeks of lineage tracing post Tamoxifen under therapeutic pressure with either vehicle, Vorapaxar, or anti-IL1R1 antibody.
 
 **_IGO18200_** - Jupyter notebook to process _KPfrt Slc4a11<sup>MCD/+</sup> Rosa26<sup>mTmG/+</sup>_ tumors harvested 17 weeks post tumor induction after ~2 weeks of lineage tracing post Tamoxifen under therapeutic pressure with either vehicle, Vorapaxar, or anti-IL1R1 antibody.
